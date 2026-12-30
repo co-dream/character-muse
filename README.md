@@ -1,6 +1,6 @@
 # character-muse
 
-Muse AI 專用角色資產一條龍 Skill：先生成高精、反平均臉嘅 3:4 鎖臉大頭，經你確認後，再用 Muse Image 單張直出 16:9 無頭無頸人物三視圖。全程只用 Muse 原生圖片生成，唔需要外部生圖工具或額外 credits。
+Muse AI 專用角色資產一條龍 Skill：先生成高精、反平均臉嘅 3:4 鎖臉大頭，經你確認後，再用 Muse Image 單張直出 16:9 無頭無頸人物三視圖。全程只用 Muse 原生圖片生成，唔需要外部生圖工具或外部 credits，但出圖會用你 Muse 帳戶自己嘅配額。
 
 A character-asset skill for Muse AI: a face-locked 3:4 portrait first, then — after your approval — a single-shot 16:9 headless three-view character sheet, generated entirely with Muse's native image tool.
 
@@ -12,6 +12,12 @@ A character-asset skill for Muse AI: a face-locked 3:4 portrait first, then — 
 - **⚡ 配角／UGC 速出**：一步純文直出 16:9 四視圖（大頭＋正面＋90° 右側身＋背面）
 
 Skill 只會喺你明確輸入 `/character-muse` 時啟用，唔會因為日常對話提到角色或相片而自動觸發。
+
+## 使用界線
+
+- 真人相只用你本人，或者已獲本人同意嘅相；未成年人要監護人同意。唔好用嚟冒充、誤導或者羞辱他人。
+- 未滿 18 歲角色固定素顏、衣領不低於鎖骨、唔露肩、唔寫身材曲線。
+- 測試樣本細，換角色或服裝未必次次成功，出圖後請逐項核對。
 
 ## 安裝（交俾 Muse.ai）
 
@@ -53,9 +59,17 @@ references/
   muse-portrait.md              # 鎖臉大頭 Prompt 規格
   muse-sheet.md                 # 三視圖 Prompt 規格
   scene-lighting.md             # 場景燈光參考
+CHANGELOG.md                    # 版本改動紀錄（唔使安裝）
 README.md                       # 本說明
 LICENSE                         # MIT License
 ```
+
+## 參考與鳴謝
+
+設計時參考過以下公開分享嘅思路；v2 起相關範本已用自己文字重寫。兩位作者同本 Skill 冇合作或背書關係。
+
+- Billel（[@billelxyz](https://x.com/billelxyz/status/2134231591895322866)）：一張圖並排多個視角嘅角色設定圖。
+- Joey 嘅 Castkit：無頭空領口服裝展示、無影平光底圖。
 
 ## License
 

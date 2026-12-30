@@ -7,7 +7,7 @@
 
 ## 一、點解喺 Muse Image 用「精簡單張直出」？（2026-12-20 實證）
 
-- **無須分兩步拼合**：Muse Image 附 `@1` 單張直出 16:9 三視圖實測 **4/4（100%）一次做出完美隱形人空領口無頭無頸**，仲零拼合接縫、背景灰階均勻（Δ 6.6–10.7）。
+- **無須分兩步拼合**：Muse Image 附 `@1` 單張直出 16:9 三視圖實測 **4/4 一次做出乾淨嘅空領口無頭無頸**（同一個女角色、同款圓領；男角色、長髮披肩、多層外套未試），仲零拼合接縫、背景灰階均勻（Δ 6.6–10.7）。
 - **精簡高訊號反而對齊更準**：過長重複規則牆會分散空間對齊注意力；聚焦「3/4 大頭頂邊留白＋無頭空領口＋肩腰膝鞋底水平齊平＋服裝前後衫腳一致＋無白分隔線」六個硬控點最穩。
 - **前後衫腳防穿崩鐵律**：務必用明確字眼同時寫死正面同背面嘅上衣下擺穿法（例如「正面與背面的上衣下擺皆整齊塞入褲頭」或「前後皆自然放於褲外」），徹底杜絕正面塞入、背面放出嘅常見錯誤。
 
@@ -17,8 +17,8 @@
 
 | 上衣領口類型 | 切位寫法 |
 |---|---|
-| **A｜有領口**（圓領、寬圓領、V 領、恤衫領、外套領、樽領、連帽） | **冇頭兼冇頸（空領口）**：`沒有頭、沒有頸、沒有頭髮，衣領以上徹底空白。[具體領口，如炭灰色純棉寬圓領]保持立體形狀，領口是一個空的深色洞口，隱約見到衣服後幅布料內側；衣服像穿在隱形身體上自然垂墜有張力，領口內沒有任何皮膚、頸樁、切口、人台或衣架，不模糊不淡出；雙手與外露手臂照常完整可見。` |
-| **B｜無包頸領口**（抹胸、細肩帶、露肩） | **冇頭保留短頸切面**：`沒有頭、沒有頭髮、沒有垂落胸前的頭髮；完整保留雙肩、平直鎖骨與鎖骨上方一小段頸底，頸頂結束於平整清晰的水平切面，切面以上全是純淨空白中性灰背景，不模糊不淡出；雙手與外露手臂照常完整可見。` |
+| **A｜有領口**（圓領、寬圓領、V 領、恤衫領、外套領、樽領、連帽） | **冇頭兼冇頸（空領口）**：`人物身形、比例與站位跟右側背面全身完全一樣，只是衣領以上空無一物：頭、頸、頭髮都不出現，原本頭部所佔的高度照樣留空，只剩灰色背景，身體不可因此放大或上移。[具體領口，如炭灰色純棉寬圓領]仍然撐起完整的立體領型，由正面望進領口是衣服內部的暗位，並看得到後領內側的布料；整件衣服保留有人穿著時的體積、垂墜與肩胸張力。領口範圍內不可出現皮膚、頸樁、切口、人台或衣架，邊緣清晰，不模糊、不淡出、不半透明；雙手與外露手臂正常完整呈現。` |
+| **B｜無包頸領口**（抹胸、細肩帶、露肩；**未滿 18 歲禁用，改用有領衫行 A**） | **冇頭保留短頸切面**：`人物身形、比例與站位跟右側背面全身完全一樣，只是不出現頭與頭髮，胸前也沒有垂下的髮絲；原本頭部所佔的高度照樣留空，身體不可因此放大或上移。雙肩、平直鎖骨與鎖骨上方一小段頸部完整保留，頸部在該處以一道平整清楚的水平邊收結，邊線以上只有乾淨的中性灰背景，邊線不模糊、不淡出；雙手與外露手臂正常完整呈現。` |
 
 > **防臉部滲漏句法**：寫中央無頭身軀嗰段**嚴禁出現「頭頂」「頭身」「大頭」字眼**，改用「肩線至腰線 vs 腰線至鞋底」描述身形；頭身比只寫在最高優先級同右側 180° 背面段。
 
@@ -28,12 +28,14 @@
 
 | 檔位 | 適用身高 | 右側背面頭身比 | 中央無頭段寫法（唔寫「頭身」） |
 |---|---|---|---|
-| **1 緊湊寫實** | 155–165 cm | `6.5–7 頭身（48:52）` | 上軀幹厚實平實、腰線居中、雙腿自然結實絕不拉長 |
+| **1 緊湊寫實** | 165 cm 或以下（成年） | `6.5–7 頭身（48:52）` | 上軀幹厚實平實、腰線居中、雙腿自然結實絕不拉長 |
 | **2 標準勻稱** | 166–175 cm | `7–7.5 頭身（45:55）` | 肩線至腰線與腰線至鞋底自然均衡、下身略長、四肢勻稱不誇張 |
-| **3 高挑修長** | 176–184 cm | `7.8–8 頭身（41:59）` | 雙肩舒展、上軀幹修長緊湊、腰線偏高、雙腿明顯長於上軀幹 |
-| **4 超模長腿** | 176+ cm 時裝 | `8.5 頭身（37:63）` | 上軀幹極短促緊湊、肋骨下極高腰線、雙腿佔無頭身軀三分之二以上 |
+| **3 高挑修長** | 176 cm 或以上（日常寫實） | `7.8–8 頭身（41:59）` | 雙肩舒展、上軀幹修長緊湊、腰線偏高、雙腿明顯長於上軀幹 |
+| **4 超模長腿** | 176 cm 或以上（只限時裝造型） | `8.5 頭身（37:63）` | 上軀幹極短促緊湊、肋骨下極高腰線、雙腿佔無頭身軀三分之二以上 |
 
-（女性角色默認加「上身輪廓輕盈自然、胸部自然適中」防 AI 誇張身材；18 歲以下唔用長腿旋鈕，衣領不低於鎖骨、無透視。）
+（**18 歲或以上**女性角色默認加「上身輪廓輕盈自然、胸部自然適中」防 AI 誇張身材。）
+
+**未滿 18 歲（唔用上表）**：右側背面頭身比填「符合 [AGE] 歲年齡的自然頭身比」；中央無頭段寫「符合 [AGE] 歲年齡的自然身形與四肢比例，衣服寬鬆合身」。唔加任何胸部、腰線或身材曲線字眼；衣領不低於鎖骨、有袖、不透視；素顏。
 
 ---
 
@@ -44,7 +46,7 @@
 
 最高優先級：全圖只有左側特大 3/4 大頭照出現臉部五官，100% 鎖定附件參考圖的 [AGE] 歲[ETHNICITY 如有][GENDER]性 [NAME] 臉孔、骨相、固有膚色、原有雀斑／痣與真實膚質，嚴禁將臉部貼到中央身軀；中央正面全身在衣領以上徹底空白無頭無頸；右側 180° 背面全身與中央嚴格同比例尺，兩者肩線、腰線、膝蓋與鞋底完全落在同一條水平線上；服裝前後結構及衫腳穿法 100% 一致。
 
-左側特大 3/4 大頭照（佔畫面寬度約 42%）：附件參考圖本人頭部向畫面[右／左]方轉約 35 度，雙眼瞳孔直接望向鏡頭，放鬆閉唇不笑。滿版大頭構圖，整個頭由頭頂到下巴佔畫面高度約 84%，頭頂髮梢完整並與上緣清楚留有約 3–5% 灰底（不貼邊、不裁切），下緣切在頸根只見一小截[具體衣領]，肩膀與上胸不入鏡，右側邊緣自然柔和融入灰底。[精煉 2–3 句確認骨相特徵、髮型與皮膚質感完全按附件原樣保留，不磨皮不美化]。
+左側特大 3/4 大頭照（佔畫面寬度約 42%）：附件參考圖本人頭部向畫面[右／左]方轉約 35 度，鼻尖朝向畫面[右／左]側，看得到的耳朵在畫面[左／右]側，雙眼瞳孔直接望向鏡頭，放鬆閉唇不笑。滿版大頭構圖，整個頭由頭頂到下巴佔畫面高度約 84%，頭頂髮梢完整並與上緣清楚留有約 3–5% 灰底（不貼邊、不裁切），下緣切在頸根只見一小截[具體衣領]，肩膀與上胸不入鏡，右側邊緣自然柔和融入灰底。[精煉 2–3 句確認骨相特徵、髮型與皮膚質感完全按附件原樣保留，不磨皮不美化]。
 
 中央無頭正面全身（正面 0°）：[按第二部分填入切位 A 空領口或 B 短頸切面]。領口正上方與右側背面頭部同等高度的區域全是純淨連續的中等中性灰（#808080）背景。這是 [AGE] 歲[GENDER]性寫實身軀，赤腳身高 [HEIGHT] cm，[按第三部分填入對應檔位身形輪廓，嚴禁出現頭頂／頭身／大頭字眼]。身體正面 0° 面向鏡頭，雙肩與骨盆端正，重心居中，雙臂自然垂下與腰間留少許空隙，雙手自然放鬆空置、每隻手恰好五指清晰，兩腿平行，雙腳平齊平放地面，沒有擺拍。
 
@@ -52,7 +54,7 @@
 
 服裝前後鎖定：[精準寫出上衣款式、顏色、材質、領口、袖長]＋**明確鎖定正面與背面的上衣下擺穿法完全一致（[前後皆整齊塞入褲頭／前後皆自然放於褲外]）**；[下裝款式、顏色、腰高、明確無腰帶或有指定腰帶]；[鞋款、顏色、平底或鞋跟高度]；[首飾或明確無首飾道具]；真實布料織紋與關節處自然穿著摺痕，完全無文字無商標。三個視角為同一套服裝與同一對鞋。
 
-膚色、燈光與相機：固有膚色為 [膚色底調]，面部、後頸、手臂與雙手屬同一底調只留細微自然色差，露出手臂為自然柔啞光皮膚。燈光為 [A1：正前略偏側超大柔光箱 5500K 純中性均勻平柔光，三個視角灰底色調完全一致，腳下僅有極微接觸陰影，無戲劇側光與偏色｜A2：18% 中性灰純色平面與完全無影平光，三個視角零腳底地影、零陰影、零暗角]。全片幅數碼相機實拍，左側 85mm、中右遠處平直機位 50mm 自然透視。真實攝影而非生成圖像。
+膚色、燈光與相機：固有膚色為 [膚色底調]，面部、後頸、手臂與雙手屬同一底調只留細微自然色差，露出手臂為自然柔啞光皮膚。燈光為 [A1：正前略偏側超大柔光箱 5500K 純中性均勻平柔光，三個視角灰底色調完全一致，腳下僅有極微接觸陰影，無戲劇側光與偏色｜A2：四面漫射的無方向柔光，人物背後只有一片均勻的 18% 中性灰，看不出牆或地；三個視角一樣亮，腳底沒有地影，全圖沒有投影、溢光或暗角]。全片幅數碼相機實拍，左側 85mm、中右遠處平直機位 50mm 自然透視。真實攝影而非生成圖像。
 
 避免：中央全身衣領以上出現任何頭、臉、頸、頸樁、頭髮、人頭輪廓或灰色橢圓；實心填滿領口或缺失後領；白色分隔線、格線、邊框、文字、商標；左格頭頂裁切、換臉或走樣；中右人物比例大小不一、肩線或鞋底高低不齊；正面塞衫腳背面放外或服裝前後不一致；多出腰帶或未列首飾道具；塑膠磨皮或過度粗顆粒油光；微笑、擺拍、多指、雙腳被裁切。
 ```
@@ -65,17 +67,34 @@
 適用情境：快速起配角／群演，或者專為 **Muse Video 2 寫實日常 UGC** 製作連戲角色表（1 步 20 秒內齊出「大頭＋正面＋90° 真右側身＋背面」，含真實日常微舊化痕跡）。實測 Muse Image 可穩定出齊全部 4 視角。
 
 ```text
-Character reference sheet: one photograph on a seamless mid-grey (#808080) studio backdrop, 16:9. Four views of the same [AGE]-year-old [ETHNICITY] [woman/man] side by side, no divider lines, no borders. LEFT: a head-and-shoulders close-up portrait, facing the camera, crown intact with clear narrow top margin. Then three full-length views at the exact same scale and horizontal shoulder/sole alignment, whole body from crown to shoes in frame: dead-on front, true 90-degree right profile, and dead-on 180-degree back. Arms relaxed at sides, standing straight, soft neutral closed-lip expression. THE PERSON: [AGE] years old, [ETHNICITY], [build] and ordinary-looking (never generic model beauty), [skin tone and undertones], [realistic subtle flaws: faint nose redness / sparse freckles / small moles], [specific eye shape, eyelid structure, brows, nose, jaw, lips], [exact hair color, part, styling with flyaways and wispy strands]. [Complete everyday outfit with subtle lived-in wear: slight fabric creases, light scuffing on shoes, explicit front-and-back hem tuck consistency, zero logos or text]. [Natural unpolished nails, bare face zero makeup or exact minimal makeup]. PHOTOGRAPHY: shot on a medium-format camera, 85 mm at f/5.6 for the portrait, 50 mm at f/8 for the full-length views; soft, even 5500K light from a large softbox, faint natural shadow under feet. Real skin: visible pores, fine facial hair, small marks, subtle natural tone variation; never airbrushed, never waxy, never plastic. Natural colour, restrained saturation. No text, no labels, no logos, no watermark.
+A casting reference photograph in 16:9, taken in a single shot against one unbroken mid-grey (#808080) studio background. The same person appears four times in a row, with nothing separating them: no divider lines, no borders. PERSON: a [AGE]-year-old [ETHNICITY] [woman/man/girl/boy], [HEIGHT cm barefoot / average height], [build], with an everyday face rather than a model's; [skin tone and undertone]; [small true-to-life irregularities: slight redness by the nose / scattered freckles / little moles]; [eye shape, eyelid structure, brows, nose, jaw, lips]; [hair colour, parting and style, with a few loose flyaway strands]. VIEW 1, far left: close portrait from the shoulders up, face square to the lens, the top of the hair fully inside the frame with a narrow strip of grey above it. VIEWS 2 to 4: the full figure, hair to shoes, at one identical scale with shoulders and soles on the same horizontal lines. View 2 is straight-on front. View 3 is a true 90-degree right profile. View 4 is straight from behind, 180 degrees. In every view the person stands upright with loose arms, a calm expression and closed lips. CLOTHES: [complete everyday outfit, with explicit front-and-back hem tuck], identical in all full-length views; the fabric is lightly creased from wear and the shoes are a little scuffed; no logos or lettering. [Natural unpolished nails; bare face with no makeup, or the exact minimal makeup]. CAMERA AND LIGHT: medium-format look, 85 mm at f/5.6 for the portrait and 50 mm at f/8 for the full figures; an even 5500K glow from one large softbox, with only a faint natural shadow beneath the feet. FINISH: skin shows open pores, soft downy hairs, tiny blemishes and gentle shifts in tone, with no airbrushing and no waxy or plastic look; true-to-life colour, slightly muted. The image contains no text, labels, logos or watermark.
 ```
+> **填寫規則**：每個方括號都要填實，用戶冇講族裔就先問，唔好估。身高寫「標準」就填 `average height`。未滿 18 歲用 `girl/boy`，`[build]` 填 `natural proportions for that age`，衣領不低於鎖骨、有袖、不透視，並固定 `bare face with no makeup`。
 
 ---
 
-## 六、出圖後 5 點強制自檢（小泰子交付前必查）
+## 六、出圖後 5 點強制自檢（交付前必查）
+
+以下係 🧍 三視圖用。⚡ 配角 4 視圖全身三格本身有頭，改用 `SKILL.md` 第五部分嘅 ⚡ 專用 5 點，唔好用第 2 點判佢失敗。
 
 1. **身份與頭頂**：左格大頭係咪 100% 鎖死參考圖本人、雙眼直望鏡頭、頭頂留白完整冇切走頭髮？
 2. **無頭無頸**：中格領口係咪乾淨空洞見後領內側、零頭零頸零頸樁零灰橢圓？
-3. **同比例齊平**：中右兩格（或 4 視圖各格）肩線、腰線、膝蓋同鞋底係咪幾乎水平齊平，冇左大右細？
+3. **同比例齊平**：中右兩格肩線、腰線、膝蓋同鞋底係咪幾乎水平齊平，冇左大右細？
 4. **服裝前後一致**：上衣下擺正面同背面係咪統一（全部塞入／全部放外）、冇多出腰帶或消失配件？
 5. **畫面乾淨度**：全圖係咪無縫中灰底、冇白色直分隔線、冇文字亂碼、雙手五指清晰完整？
 
 發現任何一條唔合格，必須用 `⚠️` 如實向用戶講明邊個位穿崩，並問要唔要即刻針對修正重抽 1 張。
+
+---
+
+## 七、後備方案：分兩步出圖再拼合（單張連續兩次修唔掂先用）
+
+適合長髮遮領口、多層外套等中格容易出錯嘅造型。Muse 只試過一次，未算穩陣；出圖後照樣逐項自檢。
+
+1. **① 全身圖（1:1，參考圖陣列必須留空）**：用第四部分範本改——
+   - 首段改為「一張 1:1 方形寫實彩色影樓服裝設定圖，並排兩個全身視角：左邊無頭正面，右邊同一人的 180° 背面」，刪走成段「左側特大 3/4 大頭照」同所有參考圖字眼。
+   - 膚色、髮色、髮型同領口闊度全部用文字寫清，因為呢步睇唔到大頭。
+   - 右邊頭頂至鞋底佔畫面高度約 94%（頭頂留約 2%、鞋底留約 4%）；左邊用同一比例，唔可以單獨放大。
+   - `避免：` 加「右邊側臉或轉頭、第三個人物」。
+2. **② 3/4 大頭（3:4，只傳入已確認大頭）**：用第四部分「左側特大 3/4 大頭照」一段做主體，寫明轉向約 35 度、雙眼望鏡頭、身穿①同一件上衣；衣領同肩膀唔好掂到接位嗰邊，嗰邊由上到下只留灰底。
+3. **拼合**：兩張縮放到同一高度，大頭放左、全身放右，再裁走底部約 1.6% 就係 16:9。冇拼合工具就交兩張原圖，如實講明未拼合。
